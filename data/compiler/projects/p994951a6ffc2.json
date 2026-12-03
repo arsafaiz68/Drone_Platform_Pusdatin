@@ -1,0 +1,78 @@
+{
+  "id": "p994951a6ffc2",
+  "name": "Kompilasi 30/11/2026",
+  "version": 1,
+  "created_at": "2026-11-30T23:44:11",
+  "updated_at": "2026-11-30T23:44:11",
+  "settings": {
+    "aspect": "16:9",
+    "fps": 30,
+    "background": "#000000",
+    "length": null
+  },
+  "media": [],
+  "tracks": [
+    {
+      "id": "T1",
+      "kind": "text",
+      "name": "T1 · Teks",
+      "hidden": false,
+      "muted": false,
+      "volume": 1.0,
+      "locked": false
+    },
+    {
+      "id": "I1",
+      "kind": "image",
+      "name": "I1 · Gambar",
+      "hidden": false,
+      "muted": false,
+      "volume": 1.0,
+      "locked": false
+    },
+    {
+      "id": "V2",
+      "kind": "video",
+      "name": "V2 · Overlay",
+      "hidden": false,
+      "muted": false,
+      "volume": 1.0,
+      "locked": false
+    },
+    {
+      "id": "V1",
+      "kind": "video",
+      "name": "V1 · Video utama",
+      "hidden": false,
+      "muted": false,
+      "volume": 1.0,
+      "locked": false
+    },
+    {
+      "id": "A1",
+      "kind": "audio",
+      "name": "A1 · Audio utama",
+      "hidden": false,
+      "muted": false,
+      "volume": 1.0,
+      "locked": false
+    },
+    {
+      "id": "A2",
+      "kind": "audio",
+      "name": "A2 · Musik latar",
+      "hidden": false,
+      "muted": false,
+      "volume": 1.0,
+      "locked": false
+    }
+  ],
+  "clips": [],
+  "export": {
+    "resolution": "1080",
+    "fps": "source",
+    "codec": "h264",
+    "quality": "very_high"
+  },
+  "duration": 0.0
+}
